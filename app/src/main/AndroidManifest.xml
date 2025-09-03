@@ -1,0 +1,33 @@
+<manifest package="com.example.ciclodevidaapp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="CicloDeVidaApp"
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Sem intent-filter: pode omitir android:exported, ou deixar false explicitamente -->
+        <activity
+            android:name=".ResumoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PreferenciasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EnderecoActivity"
+            android:exported="false" />
+
+        <!-- TEM intent-filter (MAIN/LAUNCHER) -> precisa android:exported="true" -->
+        <activity
+            android:name=".PerfilActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>
